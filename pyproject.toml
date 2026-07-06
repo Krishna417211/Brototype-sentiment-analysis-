@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "brototype-sentiment"
+version = "1.0.0"
+description = "VADER sentiment analysis API converted from Sentiment_Analysis(Bro).ipynb"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "vaderSentiment",
+    "emoji",
+]
+
+[tool.setuptools]
+packages = ["sentiment", "app"]
+
+[tool.setuptools.package-dir]
+sentiment = "src/sentiment"
+app = "app"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

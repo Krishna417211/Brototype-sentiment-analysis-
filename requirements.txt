@@ -1,0 +1,16 @@
+# Pinned runtime dependencies for the Brototype Sentiment Analysis API.
+# Install with:  pip install -r requirements.txt
+# The trailing "-e ." installs this repo's `sentiment` and `app` packages so
+# `uvicorn app.main:app` works with no PYTHONPATH tweaks.
+
+fastapi==0.139.0
+uvicorn==0.50.2
+starlette==1.3.1
+pydantic==2.13.4
+vaderSentiment==3.3.2
+emoji==2.15.0
+
+# Optional (used only by notebooks/sentiment_analysis_pipeline.py for CSV input)
+pandas==2.3.3
+
+-e .

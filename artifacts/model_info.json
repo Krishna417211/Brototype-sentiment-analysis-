@@ -1,0 +1,23 @@
+{
+  "name": "vader-sentiment",
+  "type": "lexicon-based (rule-based)",
+  "library": "vaderSentiment",
+  "library_version": "3.3.2",
+  "labels": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "thresholds": {
+    "positive_gte": 0.05,
+    "negative_lte": -0.05
+  },
+  "training_required": false,
+  "note": "VADER uses a fixed lexicon; no training/artifact download needed.",
+  "built_at": "2026-07-06T20:30:03.128100+00:00",
+  "sample_distribution": {
+    "positive": 3,
+    "negative": 2,
+    "neutral": 1
+  }
+}
